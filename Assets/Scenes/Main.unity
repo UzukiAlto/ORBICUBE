@@ -3982,7 +3982,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3e061e8776528e843a5390f311343ca6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  debugForceMobile: 1
+  debugForceMobile: 0
   gameUIRoot: {fileID: 1682418385}
   systemInputUIRoot: {fileID: 73631551}
   submitButton: {fileID: 1169484627}
@@ -4793,6 +4793,7 @@ MonoBehaviour:
   ballTargetLayerMask:
     serializedVersion: 2
     m_Bits: 1536
+  predictionLength: 6
 --- !u!1 &840908711
 GameObject:
   m_ObjectHideFlags: 0
@@ -10476,7 +10477,7 @@ MonoBehaviour:
   gameManager: {fileID: 911674053}
   ball: {fileID: 1350937329}
   moveVec: {x: 0, y: 0, z: 1}
-  baseSpeed: 10
+  baseSpeed: 7
 --- !u!1 &1813338922 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 5668016841186069515, guid: c550daf4e9510224ba0e2bce19a5ef4d, type: 3}

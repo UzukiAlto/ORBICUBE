@@ -11,10 +11,10 @@ namespace Game
         [SerializeField] private GameObject ballObject;
         [SerializeField] private GameObject predictionBall;
         [SerializeField] private LayerMask ballTargetLayerMask;
+        [SerializeField] private float predictionLength = 6f;
 
         private Material predictionBallMaterial;
 
-        private float predictionLength = 5f;
         private float maxAlpha = 0.7f;
 
         private void Awake()
