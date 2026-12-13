@@ -17,8 +17,8 @@ namespace MainSystem
         [SerializeField] private ConfigData configData;
 
         [SerializeField] private float sensitivity;
-        private const float MinSensitivity = 40f;
-        private const float MaxSensitivity = 100f;
+        private const float MinSensitivity = 50f;
+        private const float MaxSensitivity = 200f;
 
         // WebGL環境でのデルタスパイクによる急激な画面ワープを防ぎ、かつ滑らかに動く最大許容移動量
         private const float MaxDeltaPerFrame = 0.08f;
