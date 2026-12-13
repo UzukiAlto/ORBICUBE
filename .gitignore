@@ -77,3 +77,7 @@ crashlytics-build.properties
 *.dtmp
 *.bkp
 /[Aa]ssets/Free Assets/
+
+# unityroom API secret settings (HMAC key)
+**/UnityroomSettings.asset
+**/UnityroomSettings.asset.meta
